@@ -85,6 +85,31 @@
         .remove-btn:hover {
             background: #b21f2d;
         }
+        .product-cell {
+            display: flex;
+            align-items: center;
+            gap: 16px;
+        }
+        .product-img {
+            width: 60px;
+            height: 60px;
+            background: #f1f3f6;
+            border-radius: 8px;
+            object-fit: cover;
+            box-shadow: 0 1px 4px rgba(0,0,0,0.07);
+            display: block;
+        }
+        .product-info {
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+        }
+        .product-title {
+            font-weight: 600;
+            color: #333;
+            font-size: 1em;
+            margin-bottom: 4px;
+        }
         @media (max-width: 600px) {
             .container {
                 padding: 12px 4px;
@@ -95,6 +120,10 @@
             }
             h1 {
                 font-size: 1.3rem;
+            }
+            .product-img {
+                width: 40px;
+                height: 40px;
             }
         }
     </style>
@@ -111,31 +140,16 @@
                     <th>Remove</th>
                 </tr>
             </thead>
-            <tbody>
-                <tr>
-                    <td>Wireless Headphones</td>
-                    <td>1</td>
-                    <td>₹1,499</td>
-                    <td><button class="remove-btn">Remove</button></td>
-                </tr>
-                <tr>
-                    <td>Smart Watch</td>
-                    <td>2</td>
-                    <td>₹2,999</td>
-                    <td><button class="remove-btn">Remove</button></td>
-                </tr>
-                <tr>
-                    <td>Bluetooth Speaker</td>
-                    <td>1</td>
-                    <td>₹799</td>
-                    <td><button class="remove-btn">Remove</button></td>
-                </tr>
-            </tbody>
-        </table>
+            <tbody id="new-cart-items">
+                </tbody>
+            </table>
+                    
+                <!-- </table>
         <div class="cart-total">
             Total: ₹8,296
-        </div>
+        </div> -->
         <button class="checkout-btn">Proceed to Checkout</button>
     </div>
+    <script src="ecommerce.js"></script>
 </body>
-</html>```
+</html>
